@@ -68,6 +68,8 @@ kubectl config use-context sidharth-context
 ### Merging multiple KubeConfig files
 export KUBECONFIG=/path/to/first/config:/path/to/second/config:/path/to/third/config
 
+kubectl get nodes --kubeconfig ~/.kube/config
+
 **Step D: sidharth kubeconfig**
 
 kubectl config --kubeconfig=sidharth-kubeconfig \
