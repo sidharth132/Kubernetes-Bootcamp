@@ -3,6 +3,8 @@ cat ~/.kube/config
 
 In this video we move ahead with Kubernetes concepts 
 
+kubectl config view  # to check config yaml
+
 ## Kubernetes Architecture 
 First we will discuss Kubernetes Architecture and try to understand what happens under the hood when you run `kubectl run nginx --image=nginx`
 
