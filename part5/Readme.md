@@ -46,4 +46,5 @@ kubectl scale  deploy demo-app --replicas 7
 kubectl label node controlplane topology.kubernetes.io/region=us-east-1
 
 ## taints and tolerations
+kubectl label nodes node01 app=demo
 kubectl taint nodes node01 app=demo:NoSchedule
